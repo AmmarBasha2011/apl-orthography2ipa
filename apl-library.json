@@ -1,20 +1,20 @@
 {
-  "name": "orthography2ipa",
-  "package": "orthography2ipa",
-  "version": "1.0.0",
-  "title": "مكتبة orthography2ipa — مكتبة orthography2ipa للغة APL للغة APL",
-  "description": "مكتبة orthography2ipa للغة APL. كلمات عربية للغة APL تلف حزمة orthography2ipa.",
-  "entry": "orthography2ipa_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "orthography2ipa"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "orthography2ipa"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-orthography2ipa"
+ "name": "orthography2ipa",
+ "package": "orthography2ipa",
+ "version": "1.0.0",
+ "title": "مكتبة orthography2ipa للغة APL",
+ "description": "مكتبة orthography2ipa للغة APL. كلمات عربية للغة APL تلف حزمة orthography2ipa.",
+ "entry": "orthography2ipa_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "orthography2ipa"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "orthography2ipa"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-orthography2ipa"
 }
