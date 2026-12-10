@@ -3,7 +3,7 @@
  "package": "orthography2ipa",
  "version": "1.0.0",
  "title": "مكتبة orthography2ipa للغة APL",
- "description": "مكتبة orthography2ipa للغة APL. كلمات عربية للغة APL تلف حزمة orthography2ipa.",
+ "description": "تحويل الكتابة إلى رموز صوتية دولية بأسماء عربية: القواعد واللهجات والتحقق.",
  "entry": "orthography2ipa_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
