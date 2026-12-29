@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة orthography2ipa للغة APL
 
 مكتبة orthography2ipa للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `orthography2ipa`.
